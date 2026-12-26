@@ -4,6 +4,10 @@ Community source repository for the optional `zh-cn-localization` client pack fo
 
 The pack is referenced from the upstream design question [LocalExile-ClientExtender#112](https://github.com/LocalExile/LocalExile-ClientExtender/issues/112), which asks how early-boot locale payloads should be declared and deployed.
 
+## Translation source
+
+- 翻译词缀来源：台湾流亡黯道官网。
+
 ## Repository layout
 
 - `mods/zh-cn-localization/mod.json` - mod manifest.
