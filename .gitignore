@@ -1,0 +1,11 @@
+# Commercial font payloads must not be committed.
+mods/zh-cn-localization/client-assets/Art/
+**/msyh.ttf
+
+# Build outputs and packages.
+**/bin/
+**/obj/
+**/*.dll
+**/*.pdb
+**/*.zip
+**/*.nupkg
