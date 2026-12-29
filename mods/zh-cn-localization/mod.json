@@ -3,7 +3,7 @@
   "name": "简体中文",
   "description": "新增独立简体中文语言选项与静态本地化表覆盖。不占用其他语言，不改变数值、结构和英文默认。",
   "author": "LocalExile community",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "compatibleClientVersions": ["0.8.0-beta", "0.9.0-beta", "0.9.1-beta"],
   "kind": "feature",
   "depends": ["Game"],
